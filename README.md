@@ -1,2 +1,0 @@
-# SILENT-CYBER-SECURITY-TEAM
-Repository
